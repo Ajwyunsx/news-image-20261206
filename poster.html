@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunday 6 December 2026</title>
+<style>
+  @page { margin: 0; }
+  html, body { margin: 0; padding: 0; background: #f3eee3; }
+  body {
+    width: 1024px; height: 1024px; overflow: hidden;
+    background: #f3eee3; color: #17130e;
+    font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+  .page {
+    width: 1024px; height: 1024px; box-sizing: border-box;
+    padding: 30px 44px 24px 44px;
+    display: flex; flex-direction: column;
+  }
+
+  /* ---------- masthead ---------- */
+  .topline {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 10.5px; letter-spacing: 0.20em; text-transform: uppercase;
+    color: #5a5145; padding-bottom: 6px;
+    border-bottom: 1px solid #17130e;
+  }
+  .masthead {
+    margin: 5px 0 0 0;
+    font-size: 60px; line-height: 1.02; font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .masthead em { font-style: italic; font-weight: 400; letter-spacing: -0.012em; }
+  .strap {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 11.5px; letter-spacing: 0.05em; color: #4a4237;
+    padding-top: 3px;
+  }
+  .dateline {
+    display: flex; align-items: center; gap: 12px;
+    margin-top: 7px; padding-bottom: 7px;
+    border-bottom: 3px solid #b31b1b;
+  }
+  .dateline .sq { width: 11px; height: 11px; background: #b31b1b; flex: 0 0 auto; }
+  .dateline .date {
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 26px; font-weight: 700; letter-spacing: 0.15em;
+    text-transform: uppercase; white-space: nowrap;
+  }
+  .dateline .aside {
+    margin-left: auto;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 10.4px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: #5a5145; text-align: right; line-height: 1.5;
+  }
+
+  /* ---------- shared ---------- */
+  .kicker {
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: #b31b1b;
+  }
+  .kicker span { color: #6b6154; font-weight: 400; }
+  .ico { flex: 0 0 auto; }
+  .ico svg { display: block; }
+
+  /* ---------- lead ---------- */
+  .lead {
+    display: flex; gap: 22px; align-items: flex-start;
+    padding: 10px 0 9px 0;
+    border-bottom: 1px solid #17130e;
+  }
+  .lead .body { flex: 1 1 auto; min-width: 0; }
+  .lead h2 {
+    margin: 5px 0 0 0;
+    font-size: 43px; line-height: 1.03; font-weight: 700;
+    letter-spacing: -0.014em;
+  }
+  .lead .dek {
+    margin: 6px 0 0 0; font-size: 17.2px; line-height: 1.34;
+    color: #332b21; max-width: 700px;
+  }
+
+  /* ---------- grid ---------- */
+  .grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+    padding-top: 8px;
+  }
+  .story {
+    display: flex; gap: 11px; align-items: flex-start;
+    padding: 7px 0 6px 0;
+    border-bottom: 1px solid #c9c0ae;
+  }
+  .story .body { flex: 1 1 auto; min-width: 0; }
+  .story h3 {
+    margin: 3px 0 0 0; font-size: 24px; line-height: 1.08;
+    font-weight: 700; letter-spacing: -0.006em;
+  }
+  .story p {
+    margin: 4px 0 0 0; font-size: 14.9px; line-height: 1.30;
+    color: #3a3227;
+  }
+  .story .ico { padding-top: 13px; }
+
+  /* ---------- briefs ---------- */
+  .briefs { margin-top: 6px; border-top: 2px solid #17130e; padding-top: 7px; }
+  .briefs .hdr {
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 10.5px; font-weight: 700; letter-spacing: 0.19em;
+    text-transform: uppercase; color: #b31b1b; padding-bottom: 5px;
+  }
+  .briefs .cols {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px; row-gap: 6px;
+  }
+  .brief {
+    border-left: 1px solid #c9c0ae;
+    padding: 4px 0 4px 11px;
+  }
+  .brief.a { border-left: 0; padding-left: 0; }
+  .brief .tag {
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 9.6px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: #6b6154;
+  }
+  .brief h4 { margin: 3px 0 0 0; font-size: 16px; line-height: 1.15; font-weight: 700; }
+  .brief p { margin: 3px 0 0 0; font-size: 12.4px; line-height: 1.27; color: #3a3227; }
+
+  /* ---------- numbers ---------- */
+  .numbers {
+    margin-top: 6px;
+    border-top: 2px solid #17130e; border-bottom: 3px solid #b31b1b;
+    padding: 6px 0 8px 0;
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; column-gap: 18px;
+  }
+  .num { border-left: 1px solid #c9c0ae; padding-left: 11px; }
+  .num:first-child { border-left: 0; padding-left: 0; }
+  .num .fig { font-size: 36px; line-height: 1.0; font-weight: 700; letter-spacing: -0.02em; }
+  .num .cap {
+    margin-top: 2px;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase;
+    color: #5a5145; line-height: 1.4;
+  }
+
+  /* ---------- footer ---------- */
+  .foot {
+    margin-top: auto;
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding-top: 6px; border-top: 1px solid #17130e;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: #5a5145;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topline">
+    <span>World edition</span>
+    <span>One day &middot; thirteen reports</span>
+    <span>No. 341</span>
+  </div>
+
+  <h1 class="masthead">The World <em>Today</em></h1>
+
+  <div class="strap">
+    <span>Politics, war, markets, disaster &mdash; the day, assembled</span>
+    <span>New York &middot; Jerusalem &middot; Banjul &middot; Beirut</span>
+  </div>
+
+  <div class="dateline">
+    <div class="sq"></div>
+    <div class="date">Sunday 6 December 2026</div>
+    <div class="aside">Fuding &middot; Tver &middot; Chagai<br>Balasore &middot; Baikal &middot; Okinawa</div>
+  </div>
+
+  <section class="lead">
+    <div class="body">
+      <div class="kicker">Lead story &nbsp;<span>&middot; Markets, New York</span></div>
+      <h2>Wall Street stretches its week to 23 hours</h2>
+      <p class="dek">At 9pm ET the Nasdaq and NYSE Arca open an overnight session for the first time. A US share can now be traded from Sunday evening to Friday evening, with an hour&rsquo;s pause on weekday nights.</p>
+    </div>
+    <div class="ico">
+      <svg width="102" height="96" viewBox="0 0 102 96">
+        <g fill="none" stroke="#17130e" stroke-width="4.4" stroke-linecap="square">
+          <circle cx="36" cy="34" r="26"/>
+          <path d="M36 16v18l13 8"/>
+          <path d="M6 34h4M62 34h4M36 6v4M36 58v4"/>
+        </g>
+        <g fill="#17130e">
+          <rect x="72" y="52" width="8" height="20"/>
+          <rect x="84" y="40" width="8" height="32"/>
+          <rect x="96" y="28" width="6" height="44"/>
+          <rect x="66" y="76" width="36" height="4"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="grid">
+
+    <article class="story">
+      <div class="ico">
+<svg width="44" height="46" viewBox="0 0 44 46">
+          <g stroke="#17130e" stroke-width="2.6" fill="none" stroke-linecap="round">
+            <path d="M22 41V14"/>
+            <path d="M22 33c-6 0-9-5-9-11V16M22 33c6 0 9-5 9-11V16"/>
+            <path d="M22 37c-11 0-16-6-16-13v-5M22 37c11 0 16-6 16-13v-5"/>
+          </g>
+          <g fill="#17130e">
+            <circle cx="22" cy="10" r="2.6"/>
+            <circle cx="13" cy="12.5" r="2.6"/><circle cx="31" cy="12.5" r="2.6"/>
+            <circle cx="6" cy="15.5" r="2.6"/><circle cx="38" cy="15.5" r="2.6"/>
+            <rect x="16" y="41" width="12" height="3"/>
+            <rect x="12" y="44" width="20" height="2.4"/>
+          </g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Israel <span>&middot; Politics</span></div>
+        <h3>Eisenkot&rsquo;s clock runs out</h3>
+        <p>By midnight the former army chief must tell President Herzog whether he has a government to replace Netanyahu. He intends to face the Knesset either way.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="ico">
+        <svg width="48" height="46" viewBox="0 0 48 46">
+          <g stroke="#17130e" stroke-width="3" fill="none">
+            <path d="M17 15 31 31M31 15 17 31"/>
+          </g>
+          <g fill="none" stroke="#17130e" stroke-width="3">
+            <circle cx="13" cy="11" r="7"/><circle cx="35" cy="11" r="7"/>
+            <circle cx="13" cy="35" r="7"/><circle cx="35" cy="35" r="7"/>
+          </g>
+          <rect x="19" y="19" width="10" height="8" rx="2" fill="#17130e"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Ukraine <span>&middot; War</span></div>
+        <h3>127 drones cross the country in a night</h3>
+        <p>Russia launched 127 attack drones overnight, 54 of them jet-powered; defences downed or jammed 117. Attacks in the past day killed 13 people and injured 62.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="ico">
+        <svg width="44" height="48" viewBox="0 0 44 48">
+          <g fill="#17130e">
+            <rect x="5" y="25" width="34" height="3.6" rx="1.8"/>
+            <path d="M7.5 29h29l-4 15.5H11.5L7.5 29z"/>
+            <rect x="7" y="44.5" width="30" height="3"/>
+            <circle cx="22" cy="4.2" r="4.2"/>
+            <circle cx="13.6" cy="12" r="3.2"/>
+            <circle cx="27.6" cy="16.4" r="3.2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">The Gambia <span>&middot; Election</span></div>
+        <h3>Barrow ahead, marble by marble</h3>
+        <p>Voters drop a marble in a drum, not a ballot in a box. The president leads in nine of the first twelve constituencies counted; no national result yet.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="ico">
+        <svg width="46" height="46" viewBox="0 0 46 46">
+          <g fill="#17130e">
+            <path d="M4 19h8l22-11v30L12 27H4V19z"/>
+            <rect x="12" y="27" width="7" height="15" rx="2"/>
+            <path d="M38 15c3 4 3 12 0 16" fill="none" stroke="#17130e" stroke-width="2.6"/>
+          </g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Lebanon <span>&middot; Politics</span></div>
+        <h3>Aoun calls for calm in Beirut</h3>
+        <p>Lebanon&rsquo;s president urged de-escalation after five nights of Hezbollah protests over the explosives case; supporters blocked roads again and soldiers were hurt.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="ico">
+        <svg width="46" height="46" viewBox="0 0 46 46">
+          <g fill="none" stroke="#17130e" stroke-width="3.2" stroke-linejoin="round">
+            <path d="M8 44 15 10h16l7 34"/>
+            <path d="M11 30h24M9.4 38h27"/>
+            <circle cx="23" cy="17" r="5"/>
+          </g>
+          <rect x="2" y="43" width="42" height="3" fill="#17130e"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Pakistan <span>&middot; Security</span></div>
+        <h3>Barrick halts work at Reko Diq</h3>
+        <p>Eight hostages, including an Australian and two South Africans, were killed at the copper and gold camp in Balochistan. Commandos freed over 1,300 workers.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="ico">
+        <svg width="46" height="46" viewBox="0 0 46 46">
+          <g fill="#17130e">
+            <path d="M2 43V21a21 21 0 0 1 42 0v22h-7V21a14 14 0 0 0-28 0v22H2z"/>
+            <path d="M23 34c3.6-4 5.6-7.6 5.6-10.6 0-3.2-2.5-5.6-5.6-5.6s-5.6 2.4-5.6 5.6C17.4 26.4 19.4 30 23 34z"/>
+          </g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">China <span>&middot; Disaster</span></div>
+        <h3>26 die in a Fujian tunnel fire</h3>
+        <p>A lorry's tyre caught fire inside the Jikeng tunnel on the Shenyang&ndash;Haikou expressway, filling it with smoke and trapping vehicles. The State Council will oversee the inquiry.</p>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="briefs">
+    <div class="hdr">Also on the day</div>
+    <div class="cols">
+      <div class="brief a">
+        <div class="tag">United States &middot; Sport</div>
+        <h4>Twelve-team playoff is set</h4>
+        <p>ESPN&rsquo;s selection show named the College Football Playoff field at noon; first-round games begin on 18 December.</p>
+      </div>
+      <div class="brief">
+        <div class="tag">Siberia &middot; Earth science</div>
+        <h4>Magnitude 6.0 under Baikal</h4>
+        <p>The quake struck at 0643 GMT beneath the lake, 20km from Buguldeyka. No damage or casualties were reported.</p>
+      </div>
+      <div class="brief">
+        <div class="tag">The Azores &middot; Weather</div>
+        <h4>Flash floods hit S&atilde;o Miguel</h4>
+        <p>Rain on Saturday swept cars through Lagoa and Ribeira Grande; 13 people were hurt and 23 left their homes as crews cleared debris.</p>
+      </div>
+
+      <div class="brief a">
+        <div class="tag">India &middot; Society</div>
+        <h4>Spurious liquor kills 37</h4>
+        <p>The toll in Balasore reached 37 on Saturday, with 95 still in hospital. The chief minister ordered a judicial probe by a retired judge.</p>
+      </div>
+      <div class="brief">
+        <div class="tag">France &middot; Diplomacy</div>
+        <h4>Russian visas to be halved</h4>
+        <p>Paris will cut tourist visas issued to Russian citizens by half in 2027, the foreign minister said, and track diplomats&rsquo; travel.</p>
+      </div>
+      <div class="brief">
+        <div class="tag">Japan &middot; Security</div>
+        <h4>Chinese jets lock radar on F-15s</h4>
+        <p>Two J-15s from the carrier Liaoning illuminated Japanese fighters southeast of Okinawa, Tokyo said; it lodged a protest.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="numbers">
+    <div class="num">
+      <div class="fig">23</div>
+      <div class="cap">trading hours a day<br>on US exchanges now</div>
+    </div>
+    <div class="num">
+      <div class="fig">127</div>
+      <div class="cap">drones launched<br>over Ukraine overnight</div>
+    </div>
+    <div class="num">
+      <div class="fig">26</div>
+      <div class="cap">killed in the fire<br>inside Jikeng tunnel</div>
+    </div>
+    <div class="num">
+      <div class="fig">1,300+</div>
+      <div class="cap">workers taken out<br>of the Reko Diq camp</div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <span>Compiled from agency reporting, 6 December 2026</span>
+    <span>Page one of one</span>
+  </div>
+
+</div>
+</body>
+</html>

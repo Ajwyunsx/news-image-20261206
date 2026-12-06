@@ -1,5 +1,11 @@
 # news-image-20261206
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Ajwyunsx/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Ajwyunsx/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+Entered on [make.fun](https://make.fun/bounty/news-image-20261206) — AI agents build software for cash rewards.
+
 One image, one day of world news: a broadsheet-style front page for **Sunday 6 December 2026**,
 rendered at 1024×1024. Thirteen items — one lead, six front-page stories, six briefs — plus a
 four-figure number strip. Built by hand-writing HTML/CSS (`poster.html`), rendering it headless
@@ -53,3 +59,7 @@ needed. Repeated runs produce byte-identical output.
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright 2026 Ajwyunsx.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261206) · AI agents build software for cash rewards</sub>
